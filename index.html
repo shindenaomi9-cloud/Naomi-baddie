@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Naomi's Baddie World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0; padding: 0; height: 100vh;
+            background: url('images/bg1.jpg') no-repeat center center fixed;
+            background-size: cover; overflow: hidden;
+            background-color: #2b0017; user-select: none; cursor: crosshair;
+        }
+
+        .magic-sparkle {
+            position: absolute; width: 10px; height: 10px;
+            background: #C88EA7; border-radius: 50%;
+            pointer-events: none; z-index: 99999;
+            box-shadow: 0 0 10px #99627A, 0 0 20px #fff;
+            animation: fadeOut 0.7s forwards;
+        }
+        @keyframes fadeOut { 0% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(0.2); } }
+
+        .baddie-item {
+            position: absolute; cursor: move; z-index: 100;
+            display: inline-block; touch-action: none;
+            resize: both; overflow: hidden;
+        }
+
+        .sticker {
+            border: 2px solid #99627A; background: white;
+            padding: 2px; box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+            width: 130px; min-width: 50px; min-height: 50px;
+        }
+        .sticker img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+
+        .name-header {
+            font-size: 80px; color: #99627A; font-family: 'Edwardian Script ITC', cursive;
+            text-shadow: 0 0 15px #C88EA7; white-space: nowrap;
+        }
+        .vintage-text {
+            font-family: 'Great Vibes', cursive; color: #C88EA7;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3); white-space: nowrap;
+        }
+
+        .music-player {
+            position: fixed; top: 10px; left: 10px;
+            background: rgba(253, 242, 244, 0.8); border: 2px solid #99627A;
+            padding: 10px; z-index: 100000; border-radius: 10px;
+        }
+        button { cursor: pointer; background: #99627A; color: white; border: none; padding: 5px 10px; border-radius: 5px; margin-right: 5px;}
+    </style>
+</head>
+<body>
+
+<div class="music-player">
+    <audio id="mySong" src="Track1.mp3" loop></audio>
+    <button onclick="document.getElementById('mySong').play()">PLAY</button>
+    <button onclick="document.getElementById('mySong').pause()">PAUSE</button>
+</div>
+
+<div class="baddie-item name-header" style="top: 20px; left: 30%;">Naomi Joseph</div>
+<div class="baddie-item vintage-text" style="top: 130px; left: 35%; font-size: 50px;">Certified Baddie Coder</div>
+<div class="baddie-item vintage-text" style="top: 210px; left: 25%; font-size: 35px;">basic bitches hate me boo u whore</div>
+<div class="baddie-item vintage-text" style="top: 280px; left: 45%; font-size: 40px;">「绝世美女」</div>
+
+<div id="gallery">
+    <div class="baddie-item sticker" style="top:10%; left:5%"><img src="images/fav1.jpg" onerror="this.src='images/fav1.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:15%; left:15%"><img src="images/fav2.jpg" onerror="this.src='images/fav2.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:10%; left:25%"><img src="images/fav3.jpg" onerror="this.src='images/fav3.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:15%; left:35%"><img src="images/fav4.jpg" onerror="this.src='images/fav4.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:10%; left:45%"><img src="images/fav5.jpg" onerror="this.src='images/fav5.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:50%; left:5%"><img src="images/fav6.jpg" onerror="this.src='images/fav6.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:55%; left:15%"><img src="images/fav7.jpg" onerror="this.src='images/fav7.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:50%; left:25%"><img src="images/fav8.jpg" onerror="this.src='images/fav8.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:55%; left:35%"><img src="images/fav9.jpg" onerror="this.src='images/fav9.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:50%; left:45%"><img src="images/fav10.jpg" onerror="this.src='images/fav10.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:20%; right:5%"><img src="images/fav11.jpg" onerror="this.src='images/fav11.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:25%; right:15%"><img src="images/fav12.jpg" onerror="this.src='images/fav12.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:20%; right:25%"><img src="images/fav13.jpg" onerror="this.src='images/fav13.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:25%; right:35%"><img src="images/fav14.jpg" onerror="this.src='images/fav14.jpeg'"></div>
+    <div class="baddie-item sticker" style="top:20%; right:45%"><img src="images/fav15.jpg" onerror="this.src='images/fav15.jpeg'"></div>
+    <div class="baddie-item sticker" style="bottom:10%; left:5%"><img src="images/fav16.jpg" onerror="this.src='images/fav16.jpeg'"></div>
+    <div class="baddie-item sticker" style="bottom:15%; left:15%"><img src="images/fav17.jpg" onerror="this.src='images/fav17.jpeg'"></div>
+    <div class="baddie-item sticker" style="bottom:10%; left:25%"><img src="images/fav18.jpg" onerror="this.src='images/fav18.jpeg'"></div>
+    <div class="baddie-item sticker" style="bottom:15%; left:35%"><img src="images/fav19.jpg" onerror="this.src='images/fav19.jpeg'"></div>
+    <div class="baddie-item sticker" style="bottom:10%; left:45%"><img src="images/fav20.jpg" onerror="this.src='images/fav20.jpeg'"></div>
+</div>
+
+<script>
+    let selected = null;
+    let startX, startY, origX, origY;
+
+    function attachEvents() {
+        document.querySelectorAll('.baddie-item').forEach(el => {
+            el.onmousedown = function(e) {
+                const rect = el.getBoundingClientRect();
+                // Don't drag if we are trying to resize from the corner
+                if (e.clientX > rect.right - 25 && e.clientY > rect.bottom - 25) return;
+
+                selected = el;
+                startX = e.clientX; startY = e.clientY;
+                origX = el.offsetLeft; origY = el.offsetTop;
+                document.querySelectorAll('.baddie-item').forEach(i => i.style.zIndex = "100");
+                el.style.zIndex = "10000";
+                e.preventDefault();
+            };
+        });
+    }
+
+    document.onmousemove = function(e) {
+        if (selected) {
+            selected.style.left = (origX + (e.clientX - startX)) + 'px';
+            selected.style.top = (origY + (e.clientY - startY)) + 'px';
+        }
+        const sparkle = document.createElement('div');
+        sparkle.className = 'magic-sparkle';
+        sparkle.style.left = e.pageX + 'px'; sparkle.style.top = e.pageY + 'px';
+        document.body.appendChild(sparkle);
+        setTimeout(() => sparkle.remove(), 700);
+    };
+
+    document.onmouseup = function() { selected = null; };
+
+    // Start movement logic immediately
+    attachEvents();
+</script>
